@@ -1,0 +1,11 @@
+{
+  "name": "shift-tracker",
+  "version": "1.0.0",
+  "description": "CLI tool to track attendance thresholds based on shift timing and arrival time",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["attendance", "shift", "tracker"],
+  "license": "MIT"
+}
